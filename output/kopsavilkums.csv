@@ -1,0 +1,24 @@
+Scenarijs,Detalas,Iteracijas,Detekcija (%),Viltus trauksme (%),Vertejums
+S1 - Bazes scenarijs,"Taisns posms, 100m, stirna, 90 km/h",1000,88.2,0.4,✓ IZTUR
+S2 - att. 50m,Sensoru attalums 50m,1000,95.4,0.3,✓ IZTUR
+S2 - att. 100m,Sensoru attalums 100m,1000,89.5,0.3,✓ IZTUR
+S2 - att. 150m,Sensoru attalums 150m,1000,64.4,0.1,✗ NEIZTUR
+S2 - att. 200m,Sensoru attalums 200m,1000,70.8,0.3,✗ NEIZTUR
+S2 - att. 250m,Sensoru attalums 250m,1000,40.3,0.2,✗ NEIZTUR
+S3 - taisns,Cela tips: taisns,1000,89.9,0.2,✓ IZTUR
+S3 - likumains,Cela tips: likumains,1000,84.5,0.4,✗ NEIZTUR
+S4 - stirna,Tikai Stirna (1.0m),1000,88.9,0.1,✓ IZTUR
+S4 - meza_cuka,Tikai Meza cuka (1.5m),1000,90.2,0.5,✓ IZTUR
+S4 - briedis,Tikai Briedis (2.0m),1000,90.8,0.4,✓ IZTUR
+S4 - lapsa,Tikai Lapsa (0.5m),1000,92.6,0.3,✓ IZTUR
+S5 - 50 km/h,Vaditaja paspēj apstaties: 100.0%,1000,88.3,0.5,✓ IZTUR
+S5 - 70 km/h,Vaditaja paspēj apstaties: 88.8%,1000,91.2,0.5,✓ IZTUR
+S5 - 90 km/h,Vaditaja paspēj apstaties: 76.6%,1000,89.5,0.5,✓ IZTUR
+S6 - 1 limenis,Sensoru sistema: 1 limenis,1000,94.0,24.9,✗ NEIZTUR
+S6 - 2 limeni,Sensoru sistema: 2 limeni,1000,89.1,0.2,✓ IZTUR
+S7 - 1 dzivnieki,1 dzivnieki vienlaikus,1000,71.7,0.2,✗ NEIZTUR
+S7 - 2 dzivnieki,2 dzivnieki vienlaikus,500,87.1,1.5,✓ IZTUR
+S7 - 5 dzivnieki,5 dzivnieki vienlaikus,200,92.9,3.6,✓ IZTUR
+S7 - 10 dzivnieki,10 dzivnieki vienlaikus,100,97.0,6.9,✗ NEIZTUR
+S7 - 20 dzivnieki,20 dzivnieki vienlaikus,100,99.3,9.9,✗ NEIZTUR
+S7 - 50 dzivnieki,50 dzivnieki vienlaikus,100,99.9,13.6,✗ NEIZTUR
